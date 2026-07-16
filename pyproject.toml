@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=77.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "data-energy-ff"
+version = "0.1.0"
+description = "Utilities for crude-oil futures data analysis: MultiIndex CSV loading, dynamic butterfly spreads, roll-period splitting, and normalized plotting."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Deepanshu Goyal", email = "deepanshugoyal9000@gmail.com" },
+    { name = "Shubh" },
+]
+maintainers = [
+    { name = "Deepanshu Goyal", email = "deepanshugoyal9000@gmail.com" },
+]
+keywords = [
+    "futures",
+    "commodities",
+    "crude-oil",
+    "brent",
+    "wti",
+    "butterfly-spread",
+    "trading",
+    "quant",
+    "pandas",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "seaborn",
+    "plotly",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+    "build",
+    "twine",
+]
+
+[project.urls]
+Homepage = "https://github.com/shubhquant1125ff-commits/pythonlib"
+Repository = "https://github.com/shubhquant1125ff-commits/pythonlib"
+Issues = "https://github.com/shubhquant1125ff-commits/pythonlib/issues"
+Changelog = "https://github.com/shubhquant1125ff-commits/pythonlib/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
